@@ -1,3 +1,5 @@
+@import '@fontsource-variable/archivo/wdth.css';
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -8,24 +10,24 @@
   :root {
     /* Light mode using the three colors */
     --background: 0 0% 100%;
-    --foreground: 186 73% 11%; /* #023436 - dark teal */
+    --foreground: 229 24% 9%;
 
     --card: 0 0% 100%;
-    --card-foreground: 186 73% 11%; /* #023436 */
+    --card-foreground: 229 24% 9%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 186 73% 11%; /* #023436 */
+    --popover-foreground: 229 24% 9%;
 
-    --primary: 175 96% 36%; /* #03B5AA - teal */
+    --primary: 232 76% 48%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 19 100% 66%; /* #FF8552 - orange */
+    --secondary: 47 100% 59%;
     --secondary-foreground: 0 0% 100%;
 
     --muted: 175 96% 95%; /* light teal background */
     --muted-foreground: 186 73% 25%; /* darker teal text */
 
-    --accent: 19 100% 66%; /* #FF8552 - orange */
+    --accent: 47 100% 59%;
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
@@ -33,21 +35,21 @@
 
     --border: 175 96% 85%; /* light teal border */
     --input: 175 96% 85%; /* light teal input */
-    --ring: 175 96% 36%; /* #03B5AA - teal */
+    --ring: 232 76% 48%;
 
     --radius: 0.5rem;
 
     --sidebar-background: 0 0% 98%;
-    --sidebar-foreground: 186 73% 11%; /* #023436 */
+    --sidebar-foreground: 229 24% 9%;
     --sidebar-primary: 175 96% 36%; /* #03B5AA */
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 19 100% 90%; /* light orange */
-    --sidebar-accent-foreground: 186 73% 11%; /* #023436 */
+    --sidebar-accent-foreground: 229 24% 9%;
     --sidebar-border: 175 96% 85%;
     --sidebar-ring: 175 96% 36%; /* #03B5AA */
 
     /* Custom portfolio colors */
-    --portfolio-dark-teal: 186 73% 11%; /* #023436 */
+    --portfolio-dark-teal: 229 24% 9%;
     --portfolio-teal: 175 96% 36%; /* #03B5AA */
     --portfolio-orange: 19 100% 66%; /* #FF8552 */
   }
@@ -105,49 +107,6 @@
 
   body {
     @apply bg-background text-foreground;
-  }
-}
-
-/* Custom portfolio theme utilities - solid colors only */
-@layer utilities {
-  .portfolio-bg-dark-teal {
-    background-color: hsl(var(--portfolio-dark-teal));
-  }
-  
-  .portfolio-bg-teal {
-    background-color: hsl(var(--portfolio-teal));
-  }
-  
-  .portfolio-bg-orange {
-    background-color: hsl(var(--portfolio-orange));
-  }
-  
-  .portfolio-text-dark-teal {
-    color: hsl(var(--portfolio-dark-teal));
-  }
-  
-  .portfolio-text-teal {
-    color: hsl(var(--portfolio-teal));
-  }
-  
-  .portfolio-text-orange {
-    color: hsl(var(--portfolio-orange));
-  }
-  
-  .portfolio-border-teal {
-    border-color: hsl(var(--portfolio-teal));
-  }
-  
-  .portfolio-border-orange {
-    border-color: hsl(var(--portfolio-orange));
-  }
-  
-  .portfolio-glow-teal {
-    box-shadow: 0 0 20px hsla(var(--portfolio-teal), 0.3);
-  }
-  
-  .portfolio-glow-orange {
-    box-shadow: 0 0 20px hsla(var(--portfolio-orange), 0.3);
   }
 }
 
